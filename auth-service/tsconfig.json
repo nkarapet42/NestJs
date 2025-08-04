@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": "./",
+    "types": ["node"],
+    "sourceMap": true,
+    "outDir": "./dist",
+    "target": "ES2023",
+    "incremental": true,
+    "declaration": true,
+    "skipLibCheck": true,
+    "module": "nodenext",
+    "noImplicitAny": false,
+    "removeComments": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "strictNullChecks": true,
+    "resolveJsonModule": true,
+    "strictBindCallApply": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "moduleResolution": "nodenext",
+    "resolvePackageJsonExports": true,
+    "noFallthroughCasesInSwitch": false,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}
+
